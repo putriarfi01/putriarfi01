@@ -1,16 +1,17 @@
-## Hi there 👋
+# RuangSehat — Dashboard Klinik
 
-<!--
-**putriarfi01/putriarfi01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Dashboard front-end sederhana untuk ringkasan klinik, jadwal kunjungan, dan pengelolaan daftar pasien. Antarmuka menggunakan HTML, CSS responsif, dan JavaScript murni untuk membuat elemen DOM, menambah dan menghapus pasien, serta mencari dan memfilter data.
 
-Here are some ideas to get you started:
+## Menjalankan
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Buka `index.html` di browser atau jalankan server lokal dari direktori ini, misalnya:
+
+```sh
+python3 -m http.server 8000
+```
+
+Kemudian kunjungi `http://localhost:8000`.
+
+## Catatan data
+
+Dashboard ini hanya prototipe front-end. Data pasien contoh adalah data fiktif, sedangkan pasien yang ditambahkan hanya berada di memori halaman dan akan hilang saat halaman dimuat ulang. Formulir tidak mengirimkan data ke server; jangan masukkan informasi pasien nyata.
